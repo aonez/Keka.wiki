@@ -1,11 +1,11 @@
 ## Compressing with Keka
-[create an anchor](#anchors-in-markdown)
-- Formats
-- How to compress
-- Compression Method
-- Split
-- Password and encryption
-- More options
+
+- [Formats](#keka-can-compress-using-all-this-formats)
+- [How to compress](#how-to-compress-some-files)
+- [Compression method](#compression-method)
+- [Split](#creating-a-parted-compressed-file)
+- [Password and encryption](#password-protected-and-encrypted-files)
+- [More options](#more-compression-options)
 
 ---
 ### Keka can compress using all this formats:
