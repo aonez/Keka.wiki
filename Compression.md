@@ -1,3 +1,13 @@
+## Compressing with Keka
+[create an anchor](#anchors-in-markdown)
+- Formats
+- How to compress
+- Compression Method
+- Split
+- Password and encryption
+- More options
+
+---
 ### Keka can compress using all this formats:
 7z, Zip, Tar, Gzip, Bzip2, DMG, ISO
 
