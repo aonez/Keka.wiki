@@ -29,6 +29,10 @@ It was very common in the early internet days to split big files to upload them 
 ---
 
 ### Password protected and encrypted files
-If you want to share important information or just, like me, are a freak of security, you'll need to encrypt your compressed files. Keka does it quick. Just set the password you like in the Password and Repeat fields, see the padlock close, and you're set:
+If you want to share important information or just, like me, are a freak of security, you'll need to encrypt your compressed files. Keka does it quick. In **7z** and **Zip** formats, just set the password you like in the Password and Repeat fields, see the padlock close, and you're set:
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-password.gif]]
+
+* If you're compressing in 7z format, you can choose to encrypt the filenames or not.
+* Compressed files in **7z** format will be encrypted using **AES-256**.
+* Compressed files in **Zip** format will be encrypted using **Zip 2.0**. You can enable **AES-256** zip encrypted files with a command, but those files will be less portable since there's not much support in OSs yet. 
