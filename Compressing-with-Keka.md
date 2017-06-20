@@ -1,5 +1,3 @@
-### Compressing with Keka
-
 - [Formats](#keka-compression-formats)
 - [How to compress](#how-to-compress-some-files)
 - [Compression method](#compression-method)
