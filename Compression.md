@@ -1,6 +1,8 @@
 ### Keka can compress using all this formats:
 7z, Zip, Tar, Gzip, Bzip2, DMG, ISO
 
+---
+
 ### How to compress some files
 * Simply drag and drop some files to the Keka window:
 
@@ -10,8 +12,16 @@
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-dock.gif]]
 
-### Compression options
+---
 
-* You can set the method of compression, from no compression (for packaging purposes) to maximum compression. The more compression level you set, the more time the process will take:
+### Compression method
+You can set the method of compression, from no compression (for packaging purposes) to maximum compression. The more compression level you set, the more time the process will take. Depending on the type and size of the files you're compressing, changing to a higher compression method will result in substantially more little files.
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-method.gif]]
+
+---
+
+### Creating a parted compressed file
+It was very common in the early internet days to split big files to upload them easily to internet servers and for clients to download them more securely. It is still used for some purposes, with very big files, and Keka can split files. Just choose an item from the list or set your wanted size, being it in bytes [b], kilobytes [k-kb], megabytes [m-mb], gigabytes [g-gb] or terabytes [t-tb]:
+
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-split.gif]]
