@@ -24,8 +24,6 @@ RAR, 7z, Lzma, xz, Zip, Tar, Gzip, Bzip2, ISO, EXE, CAB, PAX
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-dock.gif]]
 
----
-
 ### How to extract password protected files
 
 As with any other compressed file, open it with Keka [the way you like](#how-to-extract-supported-files) and type in the password.
