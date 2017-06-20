@@ -1,6 +1,6 @@
 ### Compressing with Keka
 
-- [Formats](#keka-can-compress-using-all-this-formats)
+- [Formats](#keka-compression-formats)
 - [How to compress](#how-to-compress-some-files)
 - [Compression method](#compression-method)
 - [Split](#creating-a-parted-compressed-file)
@@ -8,7 +8,8 @@
 - [More options](#more-compression-options)
 
 ---
-### Keka can compress using all this formats:
+### Keka compression formats
+
 7z, Zip, Tar, Gzip, Bzip2, DMG, ISO
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-format.gif]]
