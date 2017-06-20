@@ -1,4 +1,4 @@
-## Compressing with Keka
+### Compressing with Keka
 
 - [Formats](#keka-can-compress-using-all-this-formats)
 - [How to compress](#how-to-compress-some-files)
