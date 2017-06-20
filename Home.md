@@ -1,4 +1,4 @@
-If you want to learn how to use **Keka**, just read these few points and you'll be set ^^.
+If you want to learn how to use **Keka**, just read these few points and you'll be set ^^
 * [Compressing with Keka](https://github.com/aonez/Keka/wiki/Compressing-with-Keka)
 * [Uninstall Keka](https://github.com/aonez/Keka/wiki/Uninstall-Keka)
 
