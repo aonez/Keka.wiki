@@ -14,8 +14,6 @@ RAR, 7z, Lzma, xz, Zip, Tar, Gzip, Bzip2, ISO, EXE, CAB, PAX
 
 * If you have [set Keka as the default extraction application](#), just double click the compressed files to extract them.
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract.gif]]
-
 * Otherwise, drag and drop some compressed files to the Keka window.
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-window.gif]]
