@@ -41,5 +41,7 @@ If you want to share important information or just, like me, are a freak of secu
 
 ### More compression options
 
-* Creating a **Solid archive** usually results in faster compression with higher ratio, but if you intend to edit the compressed file later, the precess will be slower. This option is enabled by default.
-* Checking **Exclude Mac resource forks** creates archives that look clean in non Mac systems, such as Linux or Windows. This option is enabled by default.
+* **Solid archive**: Enabled by default. Usually results in faster and with higher ratio compression, but if you intend to edit the compressed file later, the process will be slower.
+* **Exclude Mac resource forks**: Enabled by default. Creates archives that look clean in non Mac systems, such as Linux or Windows.
+* **Delete file(s) after compression**: Disabled by default. Will delete the input files after they're successfully compressed. If the compressing fails, no files will be deleted.
+* **Archive as single files**: Disabled by default. All files dropped at Keka will be compressed separately, i.e., if you drop two videos, it will result in two compressed files, one for each video.
