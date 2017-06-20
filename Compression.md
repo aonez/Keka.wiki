@@ -1,6 +1,8 @@
 ### Keka can compress using all this formats:
 7z, Zip, Tar, Gzip, Bzip2, DMG, ISO
 
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-format.gif]]
+
 ---
 
 ### How to compress some files
