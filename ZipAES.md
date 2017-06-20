@@ -1,11 +1,12 @@
 ### Encrypting Zip files using AES
 
 Keka is capable of compressing Zip files using AES cypher. By default it uses Zip Legacy 2.0, since is the most supported on all systems.
-* To **enable** AES cypher, open the Terminal.app and type this command:
+
+To **enable** AES cypher, open the Terminal.app and type this command:
 
 `defaults write com.aone.keka ZipUsingAES TRUE`
 
-* To **disable** AES cypher, open the Terminal.app and type this command:
+To **disable** AES cypher, open the Terminal.app and type this command:
 
 `defaults write com.aone.keka ZipUsingAES FALSE`
 
