@@ -35,4 +35,4 @@ If you want to share important information or just, like me, are a freak of secu
 
 * If you're compressing in 7z format, you can choose to encrypt the filenames or not.
 * Compressed files in **7z** format will be encrypted using **AES-256**.
-* Compressed files in **Zip** format will be encrypted using **Zip 2.0**. You can enable **AES-256** zip encrypted files with a command, but those files will be less portable since there's not much support in OSs yet. 
+* Compressed files in **Zip** format will be encrypted using **Zip 2.0**. You can enable **AES-256** zip encrypted files [with a command](https://github.com/aonez/Keka/wiki/ZipAES), but those files will be less portable since there's not much support in OSs yet. 
