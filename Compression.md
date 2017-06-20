@@ -33,6 +33,13 @@ If you want to share important information or just, like me, are a freak of secu
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-password.gif]]
 
-* If you're compressing in 7z format, you can choose to encrypt the filenames or not.
+* If you're compressing in 7z format, you can choose to encrypt the filenames or not by enabling the **Encrypt filenames** check.
 * Compressed files in **7z** format will be encrypted using **AES-256**.
 * Compressed files in **Zip** format will be encrypted using **Zip 2.0**. You can enable **AES-256** zip encrypted files [with a command](https://github.com/aonez/Keka/wiki/ZipAES), but those files will be less portable since there's not much support in OSs yet. 
+
+---
+
+### More compression options
+
+* Creating a **Solid archive** usually results in faster compression with higher ratio, but if you intend to edit the compressed file later, the precess will be slower. This option is enabled by default.
+* Checking **Exclude Mac resource forks** creates archives that look clean in non Mac systems, such as Linux or Windows. This option is enabled by default.
