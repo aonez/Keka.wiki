@@ -1,4 +1,4 @@
-- [Formats](#keka-compression-formats)
+- [Formats](#keka-extraction-supported-formats)
 - [How to extract](#how-to-extract-supported-files)
 
 ---
