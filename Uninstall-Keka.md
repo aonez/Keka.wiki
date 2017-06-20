@@ -1,4 +1,4 @@
-If you need to uninstall Keka, it's easy.
+If you need to uninstall Keka, it's easy. You may be asked to type your administrator password.
 
 1. Delete the `Keka.app`, that should be at `/Applications`
 2. Delete the preferences file, name `com.aone.keka.plist`, usually located at `/Users/YOURUSERNAME/Library/Preferences`
