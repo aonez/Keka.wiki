@@ -47,3 +47,4 @@ If you want to share important information or just, like me, are a freak of secu
 * **Exclude Mac resource forks**: Enabled by default. Creates archives that look clean in non Mac systems, such as Linux or Windows.
 * **Delete file(s) after compression**: Disabled by default. Will delete the input files after they're successfully compressed. If the compressing fails, no files will be deleted.
 * **Archive as single files**: Disabled by default. All files dropped at Keka will be compressed separately, i.e., if you drop two videos, it will result in two compressed files, one for each video.
+* **Volume name**: It applies to DMG and ISO compression. Optional. It's the name that the image will use when mounted in macOS.
