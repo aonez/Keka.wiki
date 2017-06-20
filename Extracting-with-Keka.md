@@ -1,6 +1,6 @@
 - [Formats](#keka-extraction-supported-formats)
 - [How to extract](#how-to-extract-supported-files)
-- [Extract password protected files](#how-to-extract-supported-files)
+- [Extract password protected files](#how-to-extract-password-protected-files)
 
 ---
 
