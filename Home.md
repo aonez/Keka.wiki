@@ -1,3 +1,4 @@
+# Keka
 The macOS file archiver (http://www.kekaosx.com)
 
 ### Compression formats supported:
@@ -5,3 +6,6 @@ The macOS file archiver (http://www.kekaosx.com)
 
 ### Extraction formats supported:
 RAR, 7z, Lzma, xz, Zip, Tar, Gzip, Bzip2, ISO, EXE, CAB, PAX
+
+### Some information
+* Compression
