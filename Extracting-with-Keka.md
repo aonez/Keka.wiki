@@ -2,15 +2,13 @@
 - [How to extract](#how-to-extract-supported-files)
 - [Extract password protected files](#how-to-extract-password-protected-files)
 
----
-
-### Keka extraction supported formats
+## Keka extraction supported formats
 
 RAR, 7z, Lzma, xz, Zip, Tar, Gzip, Bzip2, ISO, EXE, CAB, PAX
 
 ---
 
-### How to extract supported files
+## How to extract supported files
 
 * If you have [set Keka as the default extraction application](#), just double click the compressed files to extract them.
 
@@ -22,7 +20,7 @@ RAR, 7z, Lzma, xz, Zip, Tar, Gzip, Bzip2, ISO, EXE, CAB, PAX
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-dock.gif]]
 
-### How to extract password protected files
+## How to extract password protected files
 
 As with any other compressed file, open it with Keka [the way you like](#how-to-extract-supported-files) and type in the password.
 
