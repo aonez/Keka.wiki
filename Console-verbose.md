@@ -1,4 +1,4 @@
-## Default verbose
+## Default
 
 If you need to see more messages about what's going on in the [Console.app](https://en.wikipedia.org/wiki/List_of_macOS_components#Console), enable the dev environment:
 ```bash
