@@ -9,3 +9,5 @@ The paths that can be used are these:
 If you don't have the binary on your machine, you can download a trial version [here](http://www.rarlab.com/download.htm) or buy the full version [here](http://www.rarlab.com/shop2rarlab-index.php?prod=winrar&x-source=winraronly).
 
 Note you'll need the command line version compiled for Mac OS X/macOS.
+
+Thanks to Alexander Roshal and the RARLAB team for it's great work.
