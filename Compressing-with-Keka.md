@@ -1,6 +1,6 @@
 - [Formats](#keka-compression-formats)
 - [How to compress](#how-to-compress-some-files)
-- [How to compress using rar](https://github.com/aonez/Keka/wiki/Rar-compression)
+- [How to compress with rar](https://github.com/aonez/Keka/wiki/Rar-compression)
 
 - [Compression method](#compression-method)
 - [Split](#creating-a-parted-compressed-file)
