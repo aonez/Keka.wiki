@@ -1,13 +1,23 @@
 Since version 1.1.0, Keka supports RAR compression if the `rar` binary is found on your machine.
 
+If you don't have the binary on your machine, you can download a trial version [here](http://www.rarlab.com/download.htm) or buy the full version [here](http://www.rarlab.com/shop2rarlab-index.php?prod=winrar&x-source=winraronly).
+
+Note you'll need the command line version compiled for Mac OS X/macOS.
+
+## Where to put the `rar` binary
+
 The paths that can be used are these:
 
 - `/bin/rar`
 - `/usr/local/bin/rar`
 - `~/bin/rar`
 
-If you don't have the binary on your machine, you can download a trial version [here](http://www.rarlab.com/download.htm) or buy the full version [here](http://www.rarlab.com/shop2rarlab-index.php?prod=winrar&x-source=winraronly).
+## Easy way to put it there
 
-Note you'll need the command line version compiled for Mac OS X/macOS.
+```bash
+cp <DOWNLOADED_PATH/rar> /usr/local/bin/
+```
 
-Thanks to Alexander Roshal and the RARLAB team for it's great work.
+Remember to restart Keka.
+
+Many thanks to Alexander Roshal and the RARLAB team for it's great work.
