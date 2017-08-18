@@ -1,3 +1,5 @@
+Welcome to the Keka wiki!
+
 ## How to use
 
 If you want to learn how to use Keka, just read these few points and you'll be set ^^
