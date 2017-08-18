@@ -1,4 +1,4 @@
-Since version 1.1.0, Keka supports RAR compression if a binary is found on your machine.
+Since version 1.1.0, Keka supports RAR compression if the `rar` binary is found on your machine.
 
 The paths that can be used are those:
 
