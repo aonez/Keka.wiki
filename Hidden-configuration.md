@@ -8,9 +8,9 @@ There're some parameters that do not have a GUI element to activate/deactivate t
 
 ## Compression and extraction
 
-- `UseMultithreadLzip`: Use plzip instead of lzip. Determining yet which will be the default.
+- `UseMultithreadLzip`: Use [plzip](http://www.nongnu.org/lzip/plzip.html) instead of [lzip](http://www.nongnu.org/lzip/). Determining yet which will be the default.
 
-- `UseMultithreadPbzip2`: Use pbzip2 instead of lbzip2. Deactivated by default.
+- `UseMultithreadPbzip2`: Use [pbzip2](http://compression.ca/pbzip2/) instead of [lbzip2](http://lbzip2.org). Deactivated by default.
 
 ## Compression
 
