@@ -4,7 +4,7 @@ There're some parameters that do not have a GUI element to activate/deactivate t
 
 - `ForceOldQueue`: Use the old queue system. Deactivated by default.
 
-- Take a look at the [verbose](https://github.com/aonez/Keka/wiki/Console-verbose) parameters.
+- Take a look at the [verbose parameters](https://github.com/aonez/Keka/wiki/Console-verbose).
 
 ## Compression and extraction
 
