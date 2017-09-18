@@ -1,12 +1,14 @@
 There're some parameters that do not have a GUI element to activate/deactivate them, so you'll need to set them using the terminal.
 
-## How to activate/deactivate them
+# How to activate/deactivate them
 
 Just open the [Terminal.app](https://en.wikipedia.org/wiki/Terminal_(macOS)) and write this:
 
 ```bash
 defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 ```
+
+# Hidden parameters
 
 ## General
 
