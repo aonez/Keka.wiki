@@ -14,7 +14,7 @@ There're some parameters that do not have a GUI element to activate/deactivate t
 
 ## Compression
 
-- `ZipUsingAES`: [Use AES256 when creating a password protected zip](https://github.com/aonez/Keka/wiki/ZipAES). Deactivated by default. Note that as of macOS 10.12, this file is not supported on the system without a third party app, (like Keka 👍).
+- `ZipUsingAES`: [Use AES256 when creating a password protected zip](https://github.com/aonez/Keka/wiki/ZipAES). Deactivated by default. Note that as of macOS 10.12, this file is not supported on the system without a third party app (like Keka 👍).
 
 - `ExportPassword`: When compressing with a password set, this option will generate a txt containing the password near to the compressed file and with the same name. Deactivated by default. In honor to Sean.
 
