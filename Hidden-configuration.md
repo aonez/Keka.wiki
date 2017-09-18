@@ -1,5 +1,13 @@
 There're some parameters that do not have a GUI element to activate/deactivate them, so you'll need to set them using the terminal.
 
+## How to activate/deactivate them
+
+Just open the [Terminal.app](https://en.wikipedia.org/wiki/Terminal_(macOS)) and write this:
+
+```bash
+defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
+```
+
 ## General
 
 - `ForceOldQueue`: Use the old queue system. Deactivated by default.
@@ -23,16 +31,6 @@ There're some parameters that do not have a GUI element to activate/deactivate t
 - `UseGrowl`: Use or don't notifications. Activated by default. Since v1.1.0, [Growl](https://en.wikipedia.org/wiki/Growl_(software)) is no more used for notifications. The parameter will stay with this name for better legacy compatibility and to show gratitude to the [Growl project](http://growl.info). This parameter has it's space in the GUI, but since the introduction of Notification Center was removed. [It may get it's space again](https://github.com/aonez/Keka/issues/73), after all.
 
 - `GrowlBlocksExit`: If `UseGrowl` is activated, Keka waits a few seconds before quitting so the notification action can be triggered. Disabling this will render the notification actions unusable on some cases. Activated by default.
-
----
-
-### How to activate/deactivate them
-
-Just open the [Terminal.app](https://en.wikipedia.org/wiki/Terminal_(macOS)) and write this:
-
-```bash
-defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
-```
 
 ---
 
