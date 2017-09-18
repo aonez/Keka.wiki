@@ -4,6 +4,8 @@ There're some parameters that do not have a GUI element to activate/deactivate t
 
 - `ForceOldQueue`: Use the old queue system. Deactivated by default.
 
+- Verbose: Take a look at the [verbose](https://github.com/aonez/Keka/wiki/Console-verbose) parameters.
+
 ## Compression and extraction
 
 - `UseMultithreadLzip`: Use plzip instead of lzip. Determining yet which will be the default.
