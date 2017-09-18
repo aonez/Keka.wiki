@@ -8,7 +8,7 @@ Just open the [Terminal.app](https://en.wikipedia.org/wiki/Terminal_(macOS)) and
 defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 ```
 
-# Hidden parameters
+# Hidden configuration
 
 ## General
 
