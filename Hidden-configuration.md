@@ -16,7 +16,7 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 
 ## Compression and extraction
 
-- `UseMultithreadLzip`: Use [plzip](http://www.nongnu.org/lzip/plzip.html) instead of [lzip](http://www.nongnu.org/lzip/). Determining yet which will be the default.
+- `UseMultithreadLzip`: Use [plzip](http://www.nongnu.org/lzip/plzip.html) instead of [lzip](http://www.nongnu.org/lzip/). Activated by default.
 
 - `UseMultithreadPbzip2`: Use [pbzip2](http://compression.ca/pbzip2/) instead of [lbzip2](http://lbzip2.org). Deactivated by default.
 
