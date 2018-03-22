@@ -2,7 +2,7 @@ Keka has some built in Preferences, that you can customise at your will. Open th
 
 ## Reset the preferences
 
-Open the `Terminal.app` and paste this code (with Keka closed):
+Open the `Terminal.app` and execute this code (with Keka closed):
 ```sh
 defaults delete com.aone.keka
 ```
