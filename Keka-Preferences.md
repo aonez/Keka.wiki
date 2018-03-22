@@ -4,7 +4,7 @@ Keka has some built in Preferences, that you can customise at your will. Open th
 
 Open the `Terminal.app` and paste this code (with Keka closed):
 ```sh
-defaults delete ~/Library/Preferences/com.aone.keka
+defaults delete com.aone.keka
 ```
 
 ## General preferences
