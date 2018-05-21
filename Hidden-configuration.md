@@ -18,9 +18,9 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 
 - `UseMultithreadLzip`: Use [plzip](http://www.nongnu.org/lzip/plzip.html) instead of [lzip](http://www.nongnu.org/lzip/). Disabled by default.
 
-- `UseMultithreadPbzip2`: Use [pbzip2](http://compression.ca/pbzip2/) instead of [lbzip2](http://lbzip2.org). Activated by default (since 1.1.0-beta.r2466 [#147](https://github.com/aonez/Keka/issues/147)).
+- `UseMultithreadPbzip2`: Use [pbzip2](http://compression.ca/pbzip2/) instead of [lbzip2](http://lbzip2.org). Activated by default. (Since 1.1.0-beta.r2466 [#147](https://github.com/aonez/Keka/issues/147)).
 
-- `ForceHFSDMG`: Force HFS+ and HFSX instead of APFS when creating a DMG for better compatibility with Mac OS X 10.11 and older. This only affects to macOS 10.12+. Enabled by default since 1.0.15 [#159](https://github.com/aonez/Keka/issues/159).
+- `ForceHFSDMG`: Force HFS+ and HFSX instead of APFS when creating a DMG for better compatibility with Mac OS X 10.11 and older. This only affects to macOS 10.12+. Enabled by default. (Since 1.0.15 [#159](https://github.com/aonez/Keka/issues/159)).
 
 ## Compression
 
