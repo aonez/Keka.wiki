@@ -41,7 +41,7 @@ If you want to share important information or just, like me, are a freak of secu
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-password.gif]]
 
-* If you're compressing in 7z format, you can choose to encrypt the filenames or not with the **Encrypt filenames** check, that is enabled by default. This option is not available on Zip since the encryption is applied per file. More info here: http://kb.winzip.com/kb/entry/147
+* If you're compressing in 7z format, you can choose to encrypt the filenames or not with the **Encrypt filenames** check, that is enabled by default. This option is not available on Zip since the encryption is applied per file. You can use some [workarounds](https://github.com/aonez/Keka/issues/194#issuecomment-394112290) if needed.
 * Compressed files in **7z** format will be encrypted using **AES-256**.
 * Compressed files in **Zip** format will be encrypted using **Zip 2.0**. You can enable **AES-256** zip encrypted files [with a command](https://github.com/aonez/Keka/wiki/ZipAES), but those files will be less portable since there's not much support in OSs yet. 
 
