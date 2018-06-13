@@ -2,15 +2,6 @@
 
 Following some limitations in sandboxing Keka can't register itself as the default application without some help. It was discovered here [#209](https://github.com/aonez/Keka/issues/209).
 
-## Set it manually
-
-As with any other application, you can set Keka as the default application for a specific format:
-
-1. Open the context menu within a file that you want to open with Keka
-2. Open the "Get Info" panel from the context menu
-3. In the "Open with:" section, select Keka as the default application
-4. Click on "Change All..." to apply this to all the files with the same extension
-
 ## Set it with a Keka helper
 
 In order to keep things simple, you can use a helper that will make the "Set Keka as default..." work seamlessly:
@@ -29,3 +20,12 @@ That's it. Now Keka will be set as the default application for it's known format
 - It is save to remove it. Just remind you'll need to install it again to use this feature.
 - The only functionality of this helper is to set Keka as the default application.
 - It runs briefly in the background once invoked when installing or when calling it from the Keka Preferences.
+
+## Set it manually
+
+As with any other application, you can set Keka as the default application for a specific format:
+
+1. Open the context menu within a file that you want to open with Keka
+2. Open the "Get Info" panel from the context menu
+3. In the "Open with:" section, select Keka as the default application
+4. Click on "Change All..." to apply this to all the files with the same extension
