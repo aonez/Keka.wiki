@@ -15,7 +15,7 @@ As with any other application, you can set Keka as the default application for a
 
 In order to keep things simple, you can use a helper that will make the "Set Keka as default..." work seamlessly:
 
-1. Download the helper:
+1. Download the helper: [KekaDefaultApp-1.0.0r4.zip](https://github.com/aonez/Keka/files/2087137/KekaDefaultApp-1.0.0r4.zip) (**NOT DEFINITIVE VERSION**)
 2. To install it, simply uncompress the ZIP where it comes and:
    1. Within the Keka preferences, click on the "Set Keka as default..." button
    2. Or open the "KekaDefaultApp.app" helper
@@ -24,7 +24,7 @@ That's it. Now Keka will be set as the default application for it's known format
 
 ### About the helper
 
-- If you've already installed the helper, you can find it here: [KekaDefaultApp-1.0.0r4.zip](https://github.com/aonez/Keka/files/2087137/KekaDefaultApp-1.0.0r4.zip) (**NOT DEFINITIVE VERSION**)
+- If you've already installed the helper, you can find it here:
    `/Users/YOURUSERNAME/Library/Containers/com.aone.keka/Data/Library/Application Support/Keka/`
 - It is save to remove it. Just remind you'll need to install it again to use this feature.
 - The only functionality of this helper is to set Keka as the default application.
