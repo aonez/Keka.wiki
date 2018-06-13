@@ -1,6 +1,6 @@
 # Set Keka as the default application
 
-Following some limitations in sandboxing Keka can't register itself as the default application without some help.
+Following some limitations in sandboxing Keka can't register itself as the default application without some help. It was discovered here #209.
 
 ## Set it manually
 
