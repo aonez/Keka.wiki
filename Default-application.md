@@ -6,7 +6,7 @@ Due some limitations in sandboxing Keka can't register itself as the default app
 
 In order to keep things simple, you can use a helper that will make the "Set Keka as default..." work seamlessly:
 
-1. Download the helper: [KekaDefaultApp v1.0.0-r.4](https://github.com/aonez/Keka/files/2087137/KekaDefaultApp-1.0.0r4.zip)
+1. Download the helper:  [KekaDefaultApp v1.0.0-r.6](https://github.com/aonez/Keka/releases/download/v1.1.1/KekaDefaultApp-1.0.0-r.6.zip)
 2. To install it, simply uncompress the ZIP where it comes and:
    1. Within the Keka preferences, click on the "Set Keka as default..." button
    2. Or open the "KekaDefaultApp.app" helper
