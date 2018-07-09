@@ -17,7 +17,7 @@ That's it. Now Keka will be set as the default application for it's known format
 
 - If you've already installed the helper, you can find it here:
    `/Users/YOURUSERNAME/Library/Containers/com.aone.keka/Data/Library/Application Support/Keka/`
-- It is save to remove it. Just remind you'll need to install it again to use this feature.
+- It is safe to remove it. Just remind you'll need to install it again to use this feature.
 - The only functionality of this helper is to set Keka as the default application.
 - It runs briefly in the background once invoked when installing or when calling it from the Keka Preferences.
 
