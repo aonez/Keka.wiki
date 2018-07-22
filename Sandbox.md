@@ -8,7 +8,7 @@ To be able to work as integrated as before, Keka will ask for access to the main
 - Create parted files
 - Open parted files just dropping one volume
 - Compress a file next to it without any save panel
-- Extract the contents of a compressed next to it without any save panel
+- Extract the contents of a compressed file next to it without any save panel
 
 In the future might be less necessary, but **as of 1.1.0 this access is required for Keka to work properly**. Keka will determine when it needs this access, and will ask for it as follows:
 
