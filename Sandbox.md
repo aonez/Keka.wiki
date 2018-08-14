@@ -17,9 +17,10 @@ To be able to work as integrated as before, Keka will ask for file access so it 
 - You can click on the suggested "Give home access" button and a panel with your user home folder selected will open.
 
 - You can also click on "Customize", and the File Access panel from the Keka Preferences will open. There you can personalize the access as you will, using the bottom list. Just click on the plus "+" button to add the folders you want Keka to have access. Multiple folders can be set (and removed) there anytime. There're also some optional recommendations:
-  - Enable full Mac access: Keka will have access trough all the Mac disk.
   - Enable external volumes access: Keka will have access in all external devices.
   - Enable home folder access: Keka will have access to your personal home folder.
+  - Enable full Mac access: manually select your Mac disk in case you want Keka to be functional with all the system files.
+
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-fileaccess-panel.png]]
 
