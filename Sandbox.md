@@ -2,7 +2,7 @@ Since version 1.1.0, Keka is sandboxed. This is a requirement to be part of the 
 
 ## Disk access
 
-To be able to work as integrated as before, Keka will ask for access to the main Mac disk. With this access Keka can:
+To be able to work as integrated as before, Keka will ask for file access so it can:
 
 - Create temporary folders for the extractions in progress
 - Create parted files
@@ -10,25 +10,32 @@ To be able to work as integrated as before, Keka will ask for access to the main
 - Compress a file next to it without any save panel
 - Extract the contents of a compressed file next to it without any save panel
 
-In the future might be less necessary, but **as of 1.1.0 this access is required for Keka to work properly**. Keka will determine when it needs this access, and will ask for it as follows:
+#### When Keka has no file access at all, for example on the first launch, will ask for it suggesting some recommendations:
 
-1. Keka shows a message noting that it needs file access:
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-fist-alert.png]]
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-alert.png]]
+- You can click on the suggested "Give home access" button and a panel with your user home folder selected will open.
 
-2. Simply **click on "Give access"** and a panel with the Mac disk selected will open, like this one:
+- You can also click on "Customize", and the File Access panel from the Keka Preferences will open. There you can personalize the access as you will, using the bottom list. Just click on the plus "+" button to add the folders you want Keka to have access. Multiple folders can be set (and removed) there anytime. There're also some optional recommendations:
+  - Enable full Mac access: Keka will have access trough all the Mac disk.
+  - Enable external volumes access: Keka will have access in all external devices.
+  - Enable home folder access: Keka will have access to your personal home folder.
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-panel.png]]
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-fileaccess-panel.png]]
 
-3. Then **click on "Give access to Keka"**. Note that you can only click on that button with the Mac disk selected (will be selected by default).
+#### If you try to make an operation where Keka has no file access yet, another alert will prompt:
+
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-operation-alert.png]]
+
+- You can click on "Give access" and a panel with the recommended folder selected will open. For example if you open a compressed file that is laying on the Desktop, Keka will ask access to the home folder.
+
+- You can also click on "Just folder access" to give Keka access to the parent folder of the operation. For example if you open a compressed file that is laying on the Desktop, Keka will ask access to the Desktop folder.
+
+- You can also click "Cancel" and go to the File Access panel on the Keka Preferences to customize the access.
 
 ## Remove disk access
 
-Keka will remember this access so it doesn't need to ask for it each time. You can remove it anytime using the terminal:
-
-```sh
-defaults delete com.aone.keka Bookmarks
-```
+Keka will remember the file access you've set so it doesn't need to ask for it each time. You can remove it anytime in the File Access panel, on the Keka Preferences. Just click on the list the folder you want to revoke access to Keka and click on the minus "-" button. Restarting Keka might me necessary for this access to be fully applied. 
 
 ## Network access
 
