@@ -1,1 +1,1 @@
-Keka, the macOS file archiver (http://www.kekaosx.com)
+Keka, the macOS file archiver (https://www.keka.io)
