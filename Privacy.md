@@ -1,0 +1,1 @@
+Keka does not send or store any kind of data from your computer.
