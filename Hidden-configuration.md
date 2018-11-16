@@ -28,6 +28,10 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 
 - `ExportPassword`: When compressing with a password set, this option will generate a txt containing the password near to the compressed file and with the same name. Disabled by default. In honor to Sean.
 
+## Extraction
+
+- `UnzipWithUNAR`: Use `UNAR` instead of `p7zip` when extracting most ZIP files. This is a bit slower but is more old-encoding friendly (#12) and respects forks and metadata (#138, #294 and #293). When extracting certain ZIP files, for example those created with `p7zip`, this setting will be ignored. Enabled by default. (Since 1.1.16)
+
 ## Notifications
 
 - `UseGrowl`: Use or don't notifications. Enabled by default. Since v1.1.0, [Growl](https://en.wikipedia.org/wiki/Growl_(software)) is no more used for notifications. The parameter will stay with this name for better legacy compatibility and to show gratitude to the [Growl project](http://growl.info). This parameter has it's space in the GUI, but since the introduction of Notification Center was removed. [It may get it's space again](https://github.com/aonez/Keka/issues/73), after all.
