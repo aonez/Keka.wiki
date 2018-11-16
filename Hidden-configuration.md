@@ -24,13 +24,13 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 
 ## Compression
 
-- `ZipUsingAES`: [Use AES256 when creating a password protected zip](https://github.com/aonez/Keka/wiki/ZipAES). Disabled by default. Note that as of macOS 10.12, this file is not supported on the system without a third party app (like Keka 👍).
+- `ZipUsingAES`: [Use AES256 when creating a password protected ZIP](https://github.com/aonez/Keka/wiki/ZipAES). Disabled by default. Note that as of macOS 10.12, this file is not supported on the system without a third party app (like Keka 👍).
 
-- `ExportPassword`: When compressing with a password set, this option will generate a txt containing the password near to the compressed file and with the same name. Disabled by default. In honor to Sean.
+- `ExportPassword`: When compressing with a password set, this option will generate a TXT containing the password near to the compressed file and with the same name. Disabled by default. In honor to Sean.
 
 ## Extraction
 
-- `UnzipWithUNAR`: Use `UNAR` instead of `p7zip` when extracting most ZIP files. This is a bit slower but is more old-encoding friendly ([#12](https://github.com/aonez/Keka/issues/12)) and respects forks and metadata ([#138](https://github.com/aonez/Keka/issues/138), [#293](https://github.com/aonez/Keka/issues/293) and [#294](https://github.com/aonez/Keka/issues/294)). When extracting certain ZIP files, for example those created with `p7zip`, this setting will be ignored. Enabled by default. (Since 1.1.16)
+- `UnzipWithUNAR`: Use `UNAR` instead of `p7zip` when extracting most ZIP files. This is a bit slower but is more old-encoding friendly ([#12](https://github.com/aonez/Keka/issues/12)) and respects forks and metadata ([#138](https://github.com/aonez/Keka/issues/138), [#293](https://github.com/aonez/Keka/issues/293) and [#294](https://github.com/aonez/Keka/issues/294)). When extracting certain ZIP files, for example those created with `p7zip`, this setting will be ignored. Enabled by default. (Since 1.1.16).
 
 ## Notifications
 
