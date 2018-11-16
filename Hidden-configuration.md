@@ -30,7 +30,7 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 
 ## Extraction
 
-- `UnzipWithUNAR`: Use `UNAR` instead of `p7zip` when extracting most ZIP files. This is a bit slower but is more old-encoding friendly (#12) and respects forks and metadata (#138, #294 and #293). When extracting certain ZIP files, for example those created with `p7zip`, this setting will be ignored. Enabled by default. (Since 1.1.16)
+- `UnzipWithUNAR`: Use `UNAR` instead of `p7zip` when extracting most ZIP files. This is a bit slower but is more old-encoding friendly ([#12](https://github.com/aonez/Keka/issues/12)) and respects forks and metadata ([#138](https://github.com/aonez/Keka/issues/138), [#293](https://github.com/aonez/Keka/issues/293) and [#294](https://github.com/aonez/Keka/issues/294)). When extracting certain ZIP files, for example those created with `p7zip`, this setting will be ignored. Enabled by default. (Since 1.1.16)
 
 ## Notifications
 
