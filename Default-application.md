@@ -1,4 +1,8 @@
-# Set Keka as the default application
+# Set Keka as the default compression application
+
+Keka **can only be set as the default application for extraction**. Do not expect Keka to replace the default behaviour of the "Compress ..." option in the context menu. You can alternatively use the bundled services, that also appear in the context menu as "Compress using Keka" or use the application [icon/window](https://github.com/aonez/Keka/wiki/Compressing-with-Keka).
+
+# Set Keka as the default extraction application
 
 Due some limitations in sandboxing Keka can't register itself as the default application without some help. It was discovered here [#209](https://github.com/aonez/Keka/issues/209).
 
