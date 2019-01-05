@@ -10,17 +10,21 @@ RAR, 7z, Lzma, xz, Zip, Tar, Gzip, Bzip2, ISO, EXE, CAB, PAX
 
 * If you have [set Keka as the default extraction application](#), just double click the compressed files to extract them.
 
-* Otherwise, drag and drop some compressed files to the Keka window.
+* Otherwise, drag and drop some compressed files to the Keka window:
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-window.gif]]
 
-* Also you can drag and drop to the Keka icon in the dock.
-
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-dock.gif]]
-
-* Don't forget you can always try to extract an unknown file with the secondary option in the Keka window.
+* Don't forget you can always try to extract an unknown file with the secondary option in the Keka window:
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-alternate.gif]]
+
+* Use the context menu services:
+
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-context-menu.gif]]
+
+* Also you can drag and drop to the Keka icon in the dock:
+
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-dock.gif]]
 
 ## How to extract password protected files
 
