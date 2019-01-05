@@ -8,21 +8,26 @@ RAR, 7z, Lzma, xz, Zip, Tar, Gzip, Bzip2, ISO, EXE, CAB, PAX
 
 ## How to extract supported files
 
-* If you have [set Keka as the default extraction application](https://github.com/aonez/Keka/wiki/Default-application), just double click the compressed files to extract them.
+* If you have [set Keka as the default extraction application](https://github.com/aonez/Keka/wiki/Default-application), just double click the compressed files to extract them
+* Drag and drop some compressed files to the Keka window
+* Use the context menu services
+* Drag and drop to the Keka icon in the dock
 
-* Otherwise, drag and drop some compressed files to the Keka window:
+### Examples
+
+###### Drag and drop some compressed files to the Keka window
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-window.gif]]
 
-* Don't forget you can always try to extract an unknown file with the secondary option in the Keka window:
+######  Don't forget you can always try to extract an unknown file with the secondary option in the Keka window
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-alternate.gif]]
 
-* Use the context menu services:
+######  Using the context menu services
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-context-menu.gif]]
 
-* Also you can drag and drop to the Keka icon in the dock:
+###### Drag and drop to the Keka icon in the dock
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-dock.gif]]
 
