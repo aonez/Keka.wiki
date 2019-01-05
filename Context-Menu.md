@@ -1,12 +1,18 @@
 Keka can be used from the context menu. Just right click on a file or folder and choose between:
 
-- Send to Keka: this option will automatically choose to extract or compress depending on the file/s
+- Send to Keka: this option will automagically choose to extract or compress
 - Extract using Keka
 - Compress using Keka
 
 ###### Compressing using the context menu service
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-context-menu.gif]]
+
+## The "Compress ..." context menu option
+
+The context menu has a system "Compress ..." option that will use the bundled macOS compressor.
+
+**This option WILL NOT be used with Keka**. You need to use the Keka services instead of this option.
 
 ## How to enable the context menu services
 
