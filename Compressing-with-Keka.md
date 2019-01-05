@@ -13,33 +13,43 @@
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-format.gif]]
 
 ## How to compress some files
-* Simply drag and drop some files to the Keka window:
+
+* Drag and drop some files to the Keka window
+* Use the context menu services
+* Drag and drop to the Keka icon in the dock
+
+### Examples
+
+###### Drag and drop some files to the Keka window
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-window.gif]]
 
-* Don't forget you have a secondary option in the Keka window, which can be useful for compressing already compressed files.
+###### Don't forget you have a secondary option in the Keka window, which can be useful for compressing already compressed files
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-alternate.gif]]
 
-* Use the context menu services:
+###### Using the context menu services
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-context-menu.gif]]
 
-* Also you can drag and drop to the Keka icon in the dock:
+###### Also you can drag and drop to the Keka icon in the dock
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-dock.gif]]
 
 ## Compression method
+
 You can set the method of compression using the slider, from no compression (for packaging purposes) to maximum compression. The more compression level you set, the more time the process will take. Depending on the type and size of the files you're compressing, changing to a higher compression method will result in substantially more little files.
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-method.gif]]
 
 ## Creating a parted compressed file
+
 It was very common in the early internet days to split big files to upload them easily to internet servers and for clients to download them more securely. It is still used for some purposes, with very big files, and Keka can split files. Just choose an item from the split list or set your wanted size, being it in bytes [b], kilobytes [k-kb], megabytes [m-mb], gigabytes [g-gb] or terabytes [t-tb].
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-split.gif]]
 
 ## Password protected and encrypted files
+
 If you want to share important information or just, like me, are a freak of security, you'll need to encrypt your compressed files. Keka does it quick. In **7z** and **Zip** formats, just set the password you like in the Password and Repeat fields, see the padlock close, and you're set.
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-password.gif]]
