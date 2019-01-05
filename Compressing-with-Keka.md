@@ -13,17 +13,21 @@
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-format.gif]]
 
 ## How to compress some files
-* Simply drag and drop some files to the Keka window.
+* Simply drag and drop some files to the Keka window:
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-window.gif]]
-
-* Also you can drag and drop to the Keka icon in the dock.
-
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-dock.gif]]
 
 * Don't forget you have a secondary option in the Keka window, which can be useful for compressing already compressed files.
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-alternate.gif]]
+
+* Use the context menu services:
+
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-context-menu.gif]]
+
+* Also you can drag and drop to the Keka icon in the dock:
+
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-dock.gif]]
 
 ## Compression method
 You can set the method of compression using the slider, from no compression (for packaging purposes) to maximum compression. The more compression level you set, the more time the process will take. Depending on the type and size of the files you're compressing, changing to a higher compression method will result in substantially more little files.
