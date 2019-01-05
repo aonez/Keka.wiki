@@ -15,7 +15,7 @@
 ## How to compress some files
 
 * Drag and drop some files to the Keka window
-* Use the context menu services
+* Use the [context menu services](https://github.com/aonez/Keka/wiki/Context-Menu)
 * Drag and drop to the Keka icon in the dock
 
 ### Examples
