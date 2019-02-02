@@ -22,12 +22,12 @@ For general use of Keka enable this one. If you need any of the other, you also 
 ```bash
 defaults write com.aone.keka DevLog -bool <TRUE/FALSE>
 ```
-#### Reader (compression/extraction process)
+#### Compression and Extraction
 If you need to troubleshot a compression/extraction process that fails, this enable this one (and the [default](#default-always-needed)):
 ```bash
 defaults write com.aone.keka DevLogReader -bool <TRUE/FALSE>
 ```
-#### Notification Center (rarely needed)
+#### Notifications (rarely needed)
 For more verbosity in the Notifications sent by Keka, use this one (and the [default](#default-always-needed)):
 ```bash
 defaults write com.aone.keka DevLogNotifications -bool <TRUE/FALSE>
