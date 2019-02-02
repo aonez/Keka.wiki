@@ -9,6 +9,12 @@ To be able to solve some issues, it may be necessary to enable the verbose mode 
 5. Open the [Console.app](https://en.wikipedia.org/wiki/List_of_macOS_components#Console) and in the search field (top right) filter by `Keka`
 6. Open Keka and repeat the process that might be causing the issue 
 
+## Disable the verbose mode
+
+1. Close Keka
+2. Open the [Terminal.app](https://en.wikipedia.org/wiki/Terminal_(macOS))
+3. Enter the mode/s (see [below](#verbose-modes)) you want to disable setting them to `false`
+
 ## Verbose modes
 
 #### Default (always needed)
