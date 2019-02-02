@@ -13,7 +13,7 @@ To be able to solve some issues, it may be necessary to enable the verbose mode 
 ## Disable the verbose mode
 
 1. Close Keka
-2. Open the [Terminal.app](https://en.wikipedia.org/wiki/Terminal_(macOS))
+2. Open the Terminal.app
 3. Enter the mode/s (see [below](#verbose-modes)) you want to disable setting them to `false`
 
 ## Verbose modes
