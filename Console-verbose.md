@@ -18,17 +18,17 @@ To be able to solve some issues, it may be necessary to enable the verbose mode 
 ## Verbose modes
 
 #### Default (always needed)
-For general use of Keka enable this one. If you need any of the other, you also need to enable this:
+For troubleshooting anything this one should be enabled:
 ```bash
 defaults write com.aone.keka DevLog -bool <TRUE/FALSE>
 ```
 #### Compression and Extraction
-If you need to troubleshot a compression/extraction process that fails, this enable this one (and the [default](#default-always-needed)):
+For troubleshooting a compression/extraction process enable this as well as the [default](#default-always-needed):
 ```bash
 defaults write com.aone.keka DevLogReader -bool <TRUE/FALSE>
 ```
 #### Notifications (rarely needed)
-For more verbosity in the Notifications sent by Keka, use this one (and the [default](#default-always-needed)):
+For troubleshooting the Notifications sent by Keka enable this as well as the [default](#default-always-needed):
 ```bash
 defaults write com.aone.keka DevLogNotifications -bool <TRUE/FALSE>
 ```
