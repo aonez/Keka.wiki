@@ -36,7 +36,7 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 
 - `UseGrowl`: Use or don't notifications. Enabled by default. Since v1.1.0, [Growl](https://en.wikipedia.org/wiki/Growl_(software)) is no more used for notifications. The parameter will stay with this name for better legacy compatibility and to show gratitude to the [Growl project](http://growl.info). This parameter has it's space in the GUI, but since the introduction of Notification Center was removed. [It may get it's space again](https://github.com/aonez/Keka/issues/73), after all.
 
-- `GrowlBlocksExit`: If `UseGrowl` is enabled, Keka waits a few seconds before quitting so the notification action can be triggered. Disabling this will render the notification actions unusable on some cases. Enabled by default.
+- `GrowlBlocksExit`: If `UseGrowl` is enabled, Keka waits a few seconds before quitting so the notification action can be triggered. Disabling this will render the notification actions unusable in some cases. Enabled by default.
 
 ---
 
