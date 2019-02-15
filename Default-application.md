@@ -15,7 +15,7 @@ In order to keep things simple, you can use a helper that will make the "Set Kek
    1. Within the Keka preferences, click on the "Set Keka as default..." button
    2. Or open the "KekaDefaultApp.app" helper
 
-That's it. Now Keka will be set as the default application for it's known formats. The helper will move itself to a location where Keka can use it any time you need it again.
+That's it. Now Keka will be set as the default application for its known formats. The helper will move itself to a location where Keka can use it any time you need it again.
 
 ### About the helper
 
