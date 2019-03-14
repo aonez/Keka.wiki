@@ -1,8 +1,8 @@
 Keka can be used from the context menu. Just right click on a file or folder and choose between:
 
-- Send to Keka: this option will automagically choose to extract or compress
-- Extract using Keka
-- Compress using Keka
+- Send to Keka <kbd>⌃</kbd><kbd>⇧</kbd><kbd>K</kbd>: this option will automagically choose to extract or compress
+- Extract using Keka <kbd>⌃</kbd><kbd>⇧</kbd><kbd>X</kbd>
+- Compress using Keka <kbd>⌃</kbd><kbd>⇧</kbd><kbd>C</kbd>
 
 ###### Compressing using the context menu service
 
