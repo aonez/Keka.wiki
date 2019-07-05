@@ -1,11 +1,11 @@
 If you need to uninstall Keka, here are some `Terminal.app` scripts to to it completely. Just copy those commands and paste them to the `Terminal.app`, found at the `Applications -> Utilities` folder.
 
-1. Delete the `Keka.app`, that should be located at your Applications folder. You may need to tupe your administrator password:
+#### 1. Delete the `Keka.app`, that should be located at your Applications folder. You may need to tupe your administrator password:
 
    ```sh
    rm ~/Applications/Keka.app
    ```
-2. Delete the preferences:
+#### 2. Delete the preferences:
 
    - For ALL versions
    ```sh
@@ -24,7 +24,7 @@ If you need to uninstall Keka, here are some `Terminal.app` scripts to to it com
    rm ~/Library/Preferences/com.aone.keka
    ```
 
-3. For legacy versions only (prior to 1.1.0), also delete the resources support folder:
+#### 3. For legacy versions only (prior to 1.1.0), also delete the resources support folder:
 
    ```sh
    rm -r ~/Library/Application Support/Keka
