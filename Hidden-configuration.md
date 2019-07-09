@@ -11,21 +11,19 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 ## General
 
 - `ForceOldQueue`: Use the old queue system. Disabled by default.
-
 - Take a look at the [verbose parameters](https://github.com/aonez/Keka/wiki/Console-verbose).
 
 ## Compression and extraction
 
 - `UseMultithreadLzip`: Use [plzip](http://www.nongnu.org/lzip/plzip.html) instead of [lzip](http://www.nongnu.org/lzip/). Enabled by default since 1.1.9.
-
 - `UseMultithreadPbzip2`: Use [pbzip2](http://compression.ca/pbzip2/) instead of [lbzip2](http://lbzip2.org). Enabled by default. (Since 1.1.0-beta.r2466 [#147](https://github.com/aonez/Keka/issues/147)).
-
+- `UnzipWithUNAR`: Use `unar` instead of `p7zip` for ZIP extraction. Enabled by default. (Since 1.1.6).
+- `UnrarWithP7ZIP `: Use `p7zip` instead of `unrar` for RAR extraction. Disabled by default. (Since 1.1.18).
 - `ForceHFSDMG`: Force HFS+ and HFSX instead of APFS when creating a DMG for better compatibility with Mac OS X 10.11 and older. This only affects to macOS 10.12+. Enabled by default. (Since 1.0.15 [#159](https://github.com/aonez/Keka/issues/159)).
 
 ## Compression
 
 - `ZipUsingAES`: [Use AES256 when creating a password protected ZIP](https://github.com/aonez/Keka/wiki/ZipAES). Disabled by default. Note that as of macOS 10.12, this file is not supported on the system without a third party app (like Keka 👍).
-
 - `ExportPassword`: When compressing with a password set, this option will generate a TXT containing the password near to the compressed file and with the same name. Disabled by default. In honor to Sean.
 
 ## Extraction
@@ -35,7 +33,6 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 ## Notifications
 
 - `UseGrowl`: Use or don't notifications. Enabled by default. Since v1.1.0, [Growl](https://en.wikipedia.org/wiki/Growl_(software)) is no more used for notifications. The parameter will stay with this name for better legacy compatibility and to show gratitude to the [Growl project](http://growl.info). This parameter has it's space in the GUI, but since the introduction of Notification Center was removed. [It may get it's space again](https://github.com/aonez/Keka/issues/73), after all.
-
 - `GrowlBlocksExit`: If `UseGrowl` is enabled, Keka waits a few seconds before quitting so the notification action can be triggered. Disabling this will render the notification actions unusable in some cases. Enabled by default.
 
 ---
