@@ -23,7 +23,7 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 
 ## Compression
 
-- `ZipUsingAES`: [Use AES256 when creating a password protected ZIP](https://github.com/aonez/Keka/wiki/ZipAES). Disabled by default. Note that as of macOS 10.12, this file is not supported on the system without a third party app (like Keka 👍).
+- `ZipUsingAES`: [Use AES256 when creating a password protected ZIP](https://github.com/aonez/Keka/wiki/ZipAES). Disabled by default. This file is only supported on macOS 10.15 or newer or with a third party app (like Keka 👍).
 - `ExportPassword`: When compressing with a password set, this option will generate a TXT containing the password near to the compressed file and with the same name. Disabled by default. In honor to Sean.
 
 ## Extraction
