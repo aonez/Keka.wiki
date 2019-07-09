@@ -19,7 +19,7 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 - `UseMultithreadPbzip2`: Use [pbzip2](http://compression.ca/pbzip2/) instead of [lbzip2](http://lbzip2.org). Enabled by default. (Since 1.1.0-beta.r2466 [#147](https://github.com/aonez/Keka/issues/147)).
 - `UnzipWithUNAR`: Use `unar` instead of `p7zip` for ZIP extraction. Enabled by default. (Since 1.1.6).
 - `UnrarWithP7ZIP `: Use `p7zip` instead of `unrar` for RAR extraction. Disabled by default. (Since 1.1.18).
-- `ForceHFSDMG`: Force HFS+ and HFSX instead of APFS when creating a DMG for better compatibility with Mac OS X 10.11 and older. This only affects to macOS 10.12+. Enabled by default. (Since 1.0.15 [#159](https://github.com/aonez/Keka/issues/159)).
+- `ForceHFSDMG`: Force HFS+ and HFSX instead of APFS when creating a DMG for better compatibility with Mac OS X 10.11 and older. This only affects macOS 10.12 and newer. Enabled by default. (Since 1.0.15 [#159](https://github.com/aonez/Keka/issues/159)).
 
 ## Compression
 
