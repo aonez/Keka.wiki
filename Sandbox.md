@@ -2,7 +2,7 @@ Since version 1.1.0, Keka is sandboxed. This is a requirement to be part of the 
 
 ## Disk access
 
-To be able to work as integrated as before, Keka will ask for file access so it can:
+To be able to work as integrated as before, Keka may ask for file access so it can:
 
 - Create temporary folders for the extractions in progress
 - Create parted files
@@ -10,29 +10,22 @@ To be able to work as integrated as before, Keka will ask for file access so it 
 - Compress a file next to it without any save panel
 - Extract the contents of a compressed file next to it without any save panel
 
-#### When Keka has no file access at all, for example on the first launch, will ask for it suggesting some recommendations:
+For example, **Keka can't compress/extract without asking a destination in a folder it has no file access**. Once you extract some files in a folder, this folder is saved for future file access, but for compression you need to add the folders/disks to the File Access list manually.
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-fist-alert.png]]
+## Customization
 
-- You can click on the suggested "Give home access" button and a panel with your user home folder selected will open.
+#### If you want to see/edit Keka's file access, open the Keka Preferences and go to the File Access panel:
 
-- You can also click on "Customize", and the File Access panel from the Keka Preferences will open. There you can personalize the access as you will, using the bottom list. Just click on the plus "+" button to add the folders you want Keka to have access. Multiple folders can be set (and removed) there anytime. There're also some optional recommendations:
+- Click on the plus "+" button to add the folders you want Keka to have access
+- Select the items in the list that you don't need file access anymore and click the "-" button to remove them
+
+Note that multiple items in the list can be set and removed at once.
+
+#### There're also some optional recommendations:
   - Enable external volumes access: Keka will have access in all external devices.
   - Enable home folder access: Keka will have access to your personal home folder.
-  - Enable full Mac access: manually select your Mac disk in case you want Keka to be functional with all the system files.
 
-
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-fileaccess-panel.png]]
-
-#### If you try to make an operation where Keka has no file access yet, another alert will prompt:
-
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-operation-alert.png]]
-
-- You can click on "Give access" and a panel with the recommended folder selected will open. For example if you open a compressed file that is laying on the Desktop, Keka will ask access to the home folder.
-
-- You can also click on "Just folder access" to give Keka access to the parent folder of the operation. For example if you open a compressed file that is laying on the Desktop, Keka will ask access to the Desktop folder.
-
-- You can also click "Cancel" and go to the File Access panel on the Keka Preferences to customize the access.
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-fileaccess-panel-v2.png]]
 
 ## Remove disk access
 
