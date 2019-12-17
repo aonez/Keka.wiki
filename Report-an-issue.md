@@ -3,7 +3,7 @@ To help understand and fix an issue, please:
 1. Open Keka
 2. Enable the [debug session](#debug-session) option
 3. Reproduce the issue
-4. Create a [new issue](https://github.com/aonez/Keka/issues/new) and attach the [log created in the debug session](#debug-logs)
+4. Create a [new issue](https://github.com/aonez/Keka/issues/new/choose) and attach the [log created in the debug session](#debug-logs)
 
 ## Debug session
 
