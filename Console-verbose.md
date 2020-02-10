@@ -36,6 +36,7 @@ defaults write com.aone.keka DevLogNotifications -bool <TRUE/FALSE>
 
 ## Examples
 ##### Enabling the [default](#default-always-needed) verbose mode in the [Terminal.app](https://en.wikipedia.org/wiki/Terminal_(macOS)):
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/terminal-verbose.png]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/terminal-verbose.png" width="626" height="337" />
+
 ##### Filtering by `Keka` process in the [Console.app](https://en.wikipedia.org/wiki/List_of_macOS_components#Console):
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/console-verbose.png]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/console-verbose.png" width="824" height="550" />
