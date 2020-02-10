@@ -9,7 +9,7 @@ To help understand and fix an issue, please:
 
 The debug session option located in the menu `Help` -> `Debug` -> `Create a debug session`:
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/create-debug-session.gif]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/create-debug-session.gif" width="600" height="139" />
 
 Activating it will create a log file that you can share with us to better understand the issue you're having. 
 
@@ -19,11 +19,11 @@ This option only is active while Keka is opened and will be deactivated automati
 
 You can see all the debug logs created using the menu `Help` -> `Debug` -> `Open logs folder`:
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/open-logs-folder.gif]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/open-logs-folder.gif" width="600" height="139" />
 
 The current used log file will be automatically selected in Finder once you click `Open logs folder`.
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/logs-folder-selected.png]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/logs-folder-selected.png" width="589" height="391" />
 
 That folder will be located at: `~/Library/Containers/com.aone.keka/Data/Library/Application Support/Keka/Logs/`
 
