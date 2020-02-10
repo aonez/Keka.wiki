@@ -11,7 +11,8 @@
 
 7z, Zip, Tar, Gzip, Bzip2, DMG, ISO
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-format.gif" width="300" height="401" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-format.gif|width=300px|height=401px]]
+
 
 ## How to compress some files
 
@@ -23,37 +24,44 @@
 
 ###### Drag and drop some files to the Keka window
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-window.gif" width="500" height="516" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-window.gif|width=500px|height=516px]]
+
 
 ###### Don't forget you have a secondary option in the Keka window, which can be useful for compressing already compressed files
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-alternate.gif" width="400" height="360" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-alternate.gif|width=400px|height=360px]]
+
 
 ###### Using the context menu services
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-context-menu.gif" width="400" height="474" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-context-menu.gif|width=400px|height=474px]]
+
 
 ###### Also you can drag and drop to the Keka icon in the dock
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-dock.gif" width="300" height="248" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-dock.gif|width=300px|height=248px]]
+
 
 ## Compression method
 
 You can set the method of compression using the slider, from no compression (for packaging purposes) to maximum compression. The more compression level you set, the more time the process will take. Depending on the type and size of the files you're compressing, changing to a higher compression method will result in substantially more little files.
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-method.gif" width="300" height="401" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-method.gif|width=300px|height=401px]]
+
 
 ## Creating a parted compressed file
 
 It was very common in the early internet days to split big files to upload them easily to internet servers and for clients to download them more securely. It is still used for some purposes, with very big files, and Keka can split files. Just choose an item from the split list or set your wanted size, being it in bytes [b], kilobytes [k-kb], megabytes [m-mb], gigabytes [g-gb] or terabytes [t-tb].
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-split.gif" width="300" height="401" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-split.gif|width=300px|height=401px]]
+
 
 ## Password protected and encrypted files
 
 If you want to share important information or just, like me, are a freak of security, you'll need to encrypt your compressed files. Keka does it quick. In **7z** and **Zip** formats, just set the password you like in the Password and Repeat fields, see the padlock close, and you're set.
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-password.gif" width="300" height="401" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-password.gif|width=300px|height=401px]]
+
 
 * If you're compressing in 7z format, you can choose to encrypt the filenames or not with the **Encrypt filenames** check, that is enabled by default. This option is not available on Zip since the encryption is applied per file. You can use some [workarounds](https://github.com/aonez/Keka/issues/194#issuecomment-394112290) if needed.
 * Compressed files in **7z** format will be encrypted using **AES-256**.
@@ -65,7 +73,8 @@ Keka is sandboxed since version 1.1.0 and thus it requires explicit file access.
 
 A quick example of how to give access:
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/file-access.gif" width="600" height="476" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/file-access.gif|width=600px|height=476px]]
+
 
 ## More compression options
 
