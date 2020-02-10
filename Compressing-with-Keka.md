@@ -1,6 +1,7 @@
 - [Formats](#keka-compression-formats)
 - [How to compress](#how-to-compress-some-files)
 - [How to compress with rar](https://github.com/aonez/Keka/wiki/Rar-compression)
+- [Compressing next to the original file](#compressing-next-to-the-original-file)
 - [Compression method](#compression-method)
 - [Split](#creating-a-parted-compressed-file)
 - [Password and encryption](#password-protected-and-encrypted-files)
@@ -57,6 +58,14 @@ If you want to share important information or just, like me, are a freak of secu
 * If you're compressing in 7z format, you can choose to encrypt the filenames or not with the **Encrypt filenames** check, that is enabled by default. This option is not available on Zip since the encryption is applied per file. You can use some [workarounds](https://github.com/aonez/Keka/issues/194#issuecomment-394112290) if needed.
 * Compressed files in **7z** format will be encrypted using **AES-256**.
 * Compressed files in **Zip** format will be encrypted using **Zip 2.0**. You can enable **AES-256** zip encrypted files [with a command](https://github.com/aonez/Keka/wiki/ZipAES), but those files will be less portable since there's not much support in OSs yet. 
+
+## Compressing next to the original file
+
+Keka is sandboxed since version 1.1.0 and thus it requires explicit file access. The "Next to original file" option needs file access to work without a save/open panel. For detailed instructions, take a look at the [Sandbox - Customization](https://github.com/aonez/Keka/wiki/Sandbox#customization) page. Note that extracting a file will give Keka file access to the extraction folder.
+
+A quick example of how to give access:
+
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/file-access.gif]]
 
 ## More compression options
 
