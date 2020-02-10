@@ -6,7 +6,7 @@ Keka can be used from the context menu. Just right click on a file or folder and
 
 ###### Compressing using the context menu service
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-context-menu.gif]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/compressing-context-menu.gif" width="400" height="474" />
 
 ## The "Compress ..." context menu option
 
