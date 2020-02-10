@@ -9,7 +9,7 @@ To help understand and fix an issue, please:
 
 The debug session option located in the menu `Help` -> `Debug` -> `Create a debug session`:
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/create-debug-session.gif" width="600" height="139" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/create-debug-session.gif|width=600px|height=139px]]
 
 Activating it will create a log file that you can share with us to better understand the issue you're having. 
 
@@ -19,13 +19,12 @@ This option only is active while Keka is opened and will be deactivated automati
 
 You can see all the debug logs created using the menu `Help` -> `Debug` -> `Open logs folder`:
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/open-logs-folder.gif" width="600" height="139" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/open-logs-folder.gif|width=600px|height=139px]]
 
 The current used log file will be automatically selected in Finder once you click `Open logs folder`.
 
-<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/logs-folder-selected.png" width="589" height="391" />
+[[https://github.com/aonez/Keka/blob/master/Wiki/Images/logs-folder-selected.png|width=589px|height=391px]]
 
 That folder will be located at: `~/Library/Containers/com.aone.keka/Data/Library/Application Support/Keka/Logs/`
 
 You can safely remove all the log files in that folder if they are no more needed.
-
