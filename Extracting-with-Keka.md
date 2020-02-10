@@ -17,22 +17,22 @@ RAR, 7z, Lzma, xz, Zip, Tar, Gzip, Bzip2, ISO, EXE, CAB, PAX
 
 ###### Drag and drop some compressed files to the Keka window
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-window.gif]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-window.gif" width="400" height="396" />
 
 ######  Don't forget you can always try to extract an unknown file with the secondary option in the Keka window
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-alternate.gif]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-alternate.gif" width="400" height="315" />
 
 ######  Using the context menu services
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-context-menu.gif]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-context-menu.gif" width="400" height="474" />
 
 ###### Drag and drop to the Keka icon in the dock
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-dock.gif]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-dock.gif" width="500" height="247" />
 
 ## How to extract password protected files
 
 As with any other compressed file, open it with Keka [the way you like](#how-to-extract-supported-files) and type in the password.
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-password.gif]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/extract-password.gif" width="500" height="305" />
