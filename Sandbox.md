@@ -25,7 +25,7 @@ Note that multiple items in the list can be set and removed at once.
   - Enable external volumes access: Keka will have access in all external devices.
   - Enable home folder access: Keka will have access to your personal home folder.
 
-[[https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-fileaccess-panel-v2.png]]
+<img src="https://github.com/aonez/Keka/blob/master/Wiki/Images/sandbox-fileaccess-panel-v2.png" width="563" height="675" />
 
 ## Remove disk access
 
