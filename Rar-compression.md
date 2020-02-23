@@ -18,7 +18,7 @@ The paths that can be used are these:
 cp <DOWNLOADED_PATH/rar> /usr/local/bin/
 ```
 
-## Using Homebrew
+## Or with help of Homebrew packet manager
 
 Use Homebrew packet manager and `brew cask install rar` command to install already prepared for Keka `rar` with one command.
 
