@@ -1,4 +1,6 @@
-Due to restrictions in access to external binaries, **final version 1.1.0 and newer has no RAR compression support**. In [some](https://github.com/aonez/Keka/releases/tag/v1.1.0-rc.1) 1.1.0 beta versions, Keka supports RAR compression if the `rar` binary is found on your machine. Also you can (at your own risk) [remove Keka's signature and run it un-sandboxed with RAR support](#un-sandbox-keka).
+Due to restrictions in access to external binaries, **final version 1.1.0 and newer has no RAR compression support** but you can (at your own risk) [remove Keka's signature and run it un-sandboxed with RAR support](#un-sandbox-keka).
+
+Without sandbox, Keka supports RAR compression if the `rar` binary is found on your machine.
 
 If you don't have the binary on your machine, you can download a trial version [here](http://www.rarlab.com/download.htm) or buy the full version [here](http://www.rarlab.com/shop2rarlab-index.php?prod=winrar&x-source=winraronly).
 
