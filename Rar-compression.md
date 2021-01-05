@@ -16,13 +16,17 @@ The paths that can be used are these:
 
 ## Easy way to put it there
 
+### Manually
+
 ```bash
 cp <DOWNLOADED_PATH/rar> /usr/local/bin/
 ```
 
-## Or with help of Homebrew package manager
+### Via [Homebrew](https://brew.sh/)
 
-Use Homebrew packet manager and `brew cask install rar` command to install it already prepared for Keka.
+```bash
+brew cask install rar
+```
 
 Remember to restart Keka.
 
