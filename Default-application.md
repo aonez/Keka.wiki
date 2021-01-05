@@ -10,7 +10,7 @@ Due some limitations in sandboxing Keka can't register itself as the default app
 
 In order to keep things simple, you can use a helper that will make the "Set Keka as default..." work seamlessly:
 
-1. [Download the helper](https://www.keka.io/defaultapp). Note that "KekaDefaultApp.app" and "KekaExternalHelper.app" are two names for the same program.
+1. [Download the helper](https://www.keka.io/defaultapp).
 2. To install it, simply uncompress the ZIP where it was downloaded and:
    1. Within the Keka preferences, click on the "Set Keka as default..." button
    2. Or open the "KekaDefaultApp.app" helper
@@ -19,6 +19,7 @@ That's it. Now Keka will be set as the default application for its known formats
 
 ### About the helper
 
+- The current version is named `KekaExternalHelper.app`. The legacy version, that still can be used, is named `KekaDefaultApp.app`.
 - If you've already installed the helper, you can find it here:
   ```
   /Users/[YOUR_USERNAME]/Library/Containers/com.aone.keka/Data/Library/Application Support/Keka/
