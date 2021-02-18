@@ -8,14 +8,14 @@ If you want to learn how to use Keka, just read these few points and you'll be s
 - [Keka Preferences](https://github.com/aonez/Keka/wiki/Keka-Preferences)
 - [Hidden Preferences](https://github.com/aonez/Keka/wiki/Hidden-configuration)
 - [Uninstall Keka](https://github.com/aonez/Keka/wiki/Uninstall-Keka)
+- [Use it from the Terminal](https://github.com/aonez/Keka/wiki/Terminal-client)
 
 ## Something isn't working
 
-If you have trouble using Keka, just head to the [Issues](https://github.com/aonez/Keka/issues) section.
+If you have trouble using Keka, head to the [Issues](https://github.com/aonez/Keka/issues) section.
 
-You can always [enable the verbose messages](https://github.com/aonez/Keka/wiki/Console-verbose) to help us understand the issue. Only enable them if needed, the performance and behaviour of Keka might be affected.
-
+You can also read [how to gather some information](https://github.com/aonez/Keka/wiki/Report-an-issue) to better share your issue.
 
 ## Thanks for using Keka!
 
-Edits and improvements to the wiki are very welcome. I'll not support any wiki translations right now.
+Edits and improvements to the wiki are very welcome.
