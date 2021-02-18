@@ -32,8 +32,6 @@ Remember to restart Keka.
 
 Many thanks to Alexander Roshal and the RARLAB team for it's great work.
 
----
-
 ## Un-sandbox Keka
 
 Note you'll need to do this every time you update Keka. This is an unsupported feature so run it at your own risk.
