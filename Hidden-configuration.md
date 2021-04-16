@@ -10,7 +10,7 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 
 ## General
 
-- `ForceOldQueue`: Use the old queue system. Disabled by default.
+- `ForceOldQueue`: Use the old queue system. Disabled by default. Obsolete in 1.2.0 and newer.
 - Take a look at the [verbose parameters](https://github.com/aonez/Keka/wiki/Console-verbose).
 
 ## Compression and extraction
