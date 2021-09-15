@@ -4,7 +4,7 @@ Since Keka version 1.2.11 you can use Keka from the Terminal.
 
 Just run the Keka binary with `-h` or `-help` for the most updated information.
 
-### Usage:
+### Usage
 
 ```txt
 Usage: Keka [options] --cli [binary] [binary specific options ...]
