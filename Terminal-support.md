@@ -1,4 +1,4 @@
-# Terminal client support
+# Command-line interface support
 
 Since Keka version 1.2.11 you can use Keka from the Terminal.
 
