@@ -7,19 +7,19 @@ Just run the Keka binary with `-h` or `-help` for the most updated information.
 ### Usage:
 
 ```txt
-Usage: Keka [options] --client [binary] [binary specific options ...]
+Usage: Keka [options] --cli [binary] [binary specific options ...]
 
-Run Keka as a Terminal client.
+Run Keka as a command-line interface process.
 
-You should run Keka with the --client option followed by the binary to use.
-Any other Keka option should go before the --client argument.
-Example: Keka --ignore-file-access --client tar -cf file.tar folder
+You should run Keka with the --cli option followed by the binary to use.
+Any other Keka option should go before the --cli argument.
+Example: Keka --ignore-file-access --cli tar -cf file.tar folder
 
 Options:
   -h, --help                     show this help message and exit
   --version                      show the Keka version
   -v, --verbose                  show verbose logging output
-  --client                       run Keka as a Terminal client
+  --cli                          run Keka as a CLI process
   --ignore-file-access           ignore the File Access warning and try the operation anyway
 
 To see each binary options just run --client [binary] --help.
@@ -50,10 +50,14 @@ Starting with Keka version 1.1.0, there're some commands that you can use while 
 **Those are not used when running the client version.**
 
 ### Basic operations:
-- `-a`: Automatic operation.
-- `-c`: Force compression.
-- `-x`: Force extraction.
+- `-a`: Automatic operation
+- `-c`: Force compression
+- `-x`: Force extraction
 
 
 ### More parameters:
-- `-sft`: Skip open files timer ([#57](https://github.com/aonez/Keka/issues/57)).
+- `-sft`: Skip open files timer ([#57](https://github.com/aonez/Keka/issues/57))
+
+### Legacy
+
+Versions from 1.2.11 to 1.2.16 should call `--client` instead of `--cli`
