@@ -49,13 +49,13 @@ Starting with Keka version 1.1.0, there're some commands that you can use while 
 
 **Those are not used when running the client version.**
 
-### Basic operations:
+### Basic operations
 - `-a`: Automatic operation
 - `-c`: Force compression
 - `-x`: Force extraction
 
 
-### More parameters:
+### More parameters
 - `-sft`: Skip open files timer ([#57](https://github.com/aonez/Keka/issues/57))
 
 ### Legacy
