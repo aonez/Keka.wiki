@@ -60,4 +60,4 @@ And other that might be enabled by Apple. Just plain file access.
 
 To keep things easy, **both WEB and MAS versions will be sandboxed**. This will reduce segmentation and help focus on a development that works anywhere and is more future proof.
 
-Some development releases may be not sandboxed if needed. You can also un-sandbox Keka at your own risk.
+Some development releases may be not sandboxed if needed. You can also [un-sandbox Keka](https://github.com/aonez/Keka/wiki/Rar-compression#un-sandbox-keka) at your own risk.
