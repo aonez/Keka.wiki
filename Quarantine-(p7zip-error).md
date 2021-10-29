@@ -1,4 +1,4 @@
-For reasons known only to macOS developers at Apple, sometimes the app is kept in quarantine after downloading using Safari.
+For reasons known only to macOS developers at Apple, sometimes the app is kept in quarantine after being downloaded using Safari.
 
 This results in an error accessing p7zip, or any of the other bundled binaries if they are set to default:
 
