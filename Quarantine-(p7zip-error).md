@@ -4,7 +4,7 @@ This results in an error accessing p7zip, or any of the other bundled binaries i
 
 ![](https://user-images.githubusercontent.com/49612/138692069-e7ecfdad-b418-4981-b204-43331c79a800.png)
 
-## Solution
+## Removing the quarantine flag
 
 You'll need to manually remove the quarantine flag, as follows:
 
