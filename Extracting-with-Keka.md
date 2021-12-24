@@ -4,7 +4,7 @@
 
 ## Keka extraction supported formats
 
-RAR, 7z, Lzma, xz, Zip, Tar, Gzip, Bzip2, ISO, EXE, CAB, PAX
+Updated list of formats here: https://www.keka.io/#supported-formats
 
 ## How to extract supported files
 
