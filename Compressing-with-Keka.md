@@ -9,7 +9,7 @@
 
 ## Keka compression formats
 
-7z, Zip, Tar, Gzip, Bzip2, DMG, ISO
+Updated list of formats here: https://www.keka.io/#supported-formats
 
 [[https://github.com/aonez/Keka/blob/master/Wiki/Images/Animated/main-window-format.gif|width=300px|height=401px]]
 
