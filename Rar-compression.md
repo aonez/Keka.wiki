@@ -39,7 +39,7 @@ Note you'll need to do this every time you update Keka. This is an unsupported f
 Simply execute this command in the Terminal:
 
 ```sh
-codesign --force --deep --sign - /Users/aone/Desktop/Keka.app
+codesign --force --deep --sign - /Applications/Keka.app
 ```
 
 Keka will now run un-sandboxed and will be able to run your own `rar` binary.
