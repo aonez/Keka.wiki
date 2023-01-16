@@ -14,8 +14,8 @@ In order to keep things simple, you can use a helper that will make the "Set Kek
 - To install it, simply uncompress the ZIP where it was downloaded and:
    1. Within the Keka preferences, click on the "Set Keka as default..." button
    2. Or open the "KekaDefaultApp.app" helper
-- You can call it with the `-s` or `--set-as-default` argument to simply set Keka as the default app, no GUI and no installation.
-  - Call it from the Terminal.app like:
+- You can call it with the `-s` or `--set-as-default` argument to simply set Keka as the default app, no GUI and no installation.<br />
+  Call it from the Terminal.app like:<br />
   `KekaExternalHelper.app/Contents/MacOS/KekaExternalHelper --set-as-default`
 
 That's it. Now Keka will be set as the default application for its known formats. The helper will move itself to a location where Keka can use it any time you need it again.
