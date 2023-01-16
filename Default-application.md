@@ -10,10 +10,13 @@ Due some limitations in sandboxing Keka can't register itself as the default app
 
 In order to keep things simple, you can use a helper that will make the "Set Keka as default..." work seamlessly:
 
-1. [Download the helper](https://www.keka.io/defaultapp).
-2. To install it, simply uncompress the ZIP where it was downloaded and:
+- [Download the helper](https://www.keka.io/defaultapp).
+- To install it, simply uncompress the ZIP where it was downloaded and:
    1. Within the Keka preferences, click on the "Set Keka as default..." button
    2. Or open the "KekaDefaultApp.app" helper
+- You can call it with the `-s` or `--set-as-default` argument to simply set Keka as the default app, no GUI and no installation.
+  - Call it from the Terminal.app like:
+  `KekaExternalHelper.app/Contents/MacOS/KekaExternalHelper --set-as-default`
 
 That's it. Now Keka will be set as the default application for its known formats. The helper will move itself to a location where Keka can use it any time you need it again.
 
