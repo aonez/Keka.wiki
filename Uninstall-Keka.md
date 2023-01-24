@@ -10,8 +10,9 @@ If you need to uninstall Keka, here are some `Terminal.app` scripts to to it com
    - Version 1.1.0 and newer
 
    ```sh
-   defaults remove com.aone.keka
-   rm -r ~/Library/Containers/com.aone.keka
+   defaults remove com.aone.keka;
+   rm -r ~/Library/Containers/com.aone.keka;
+   rm -r ~/Library/Group\ Containers/4FG648TM2A.group.com.aone.keka;
    ```
 
    - Version 1.0.X and older
