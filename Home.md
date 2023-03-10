@@ -8,7 +8,7 @@ If you want to learn how to use Keka, just read these few points and you'll be s
 - [Keka Preferences](https://github.com/aonez/Keka/wiki/Keka-Preferences)
 - [Hidden Preferences](https://github.com/aonez/Keka/wiki/Hidden-configuration)
 - [Uninstall Keka](https://github.com/aonez/Keka/wiki/Uninstall-Keka)
-- [Use it from the Terminal](https://github.com/aonez/Keka/wiki/Terminal-client)
+- [Use it from the Terminal](https://github.com/aonez/Keka/wiki/Terminal-support)
 
 ## Something isn't working
 
