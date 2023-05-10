@@ -18,7 +18,7 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 - `Use7zz`: Use `7zz` instead of `p7zip`. Enabled by default since 1.2.51.
 - `UseMultithreadLzip`: Use [plzip](http://www.nongnu.org/lzip/plzip.html) instead of [lzip](http://www.nongnu.org/lzip/). Enabled by default since 1.1.9.
 - `UseMultithreadPbzip2`: Use [pbzip2](http://compression.ca/pbzip2/) instead of [lbzip2](http://lbzip2.org). Enabled by default. (Since 1.1.0-beta.r2466 [#147](https://github.com/aonez/Keka/issues/147)).
-- `UnrarWithP7ZIP`: Use `p7zip` instead of `unrar` for RAR extraction. Disabled by default. (From 1.1.18 to 1.2.62r5179).
+- `UnrarWithP7ZIP`: Use `p7zip` instead of `unrar` for RAR extraction. Disabled by default. (From 1.1.18).
 - `ForceHFSDMG`: Force HFS+ and HFSX instead of APFS when creating a DMG for better compatibility with Mac OS X 10.11 and older. This only affects macOS 10.12 and newer. Enabled by default. (Since 1.0.15 [#159](https://github.com/aonez/Keka/issues/159)).
 - `UseISO9660`: Use ISO966 instead of UDF when creating ISO volumes, for legacy purposes. Disabled by default. (Since 1.2.57).
 
