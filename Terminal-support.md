@@ -2,9 +2,30 @@
 
 Since Keka version 1.2.11 you can use Keka from the Terminal.
 
-Just run the Keka binary with `-h` or `-help` for the most updated information.
+## Execute
 
-### Usage
+Just run the Keka binary with the `--cli` argument, like this (your Keka.app location might be different):
+
+```sh
+/Applications/Keka.app/Contents/MacOS/Keka --cli
+```
+
+## Alias
+
+You can also create an alias ([#1378](https://github.com/aonez/Keka/issues/1378#issuecomment-1872610029)) so it can be called easily (your Keka.app location might be different):
+
+```sh
+alias keka="/Applications/Keka.app/Contents/MacOS/Keka --cli"
+```
+
+Then simply execute `keka`. You can remove the alias like this:
+
+```sh
+unalias keka
+```
+
+
+## Usage
 
 ```txt
 Usage: Keka [options] --cli [binary] [binary specific options ...]
