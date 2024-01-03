@@ -27,6 +27,8 @@ unalias keka
 
 ## Usage
 
+Execute Keka with `--help` or `-h` command to print your current version usage information.
+
 ```txt
 Usage: Keka [options] --cli [binary] [binary specific options ...]
 
