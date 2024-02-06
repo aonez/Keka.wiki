@@ -34,7 +34,7 @@ Many thanks to Alexander Roshal and the RARLAB team for it's great work.
 
 ## Un-sandbox Keka
 
-Note you'll need to do this every time you update Keka. This is an unsupported feature so run it at your own risk.
+Note you'll need to do this every time you update Keka. This is an unsupported feature so run it at your own risk. If you have [issues](https://github.com/aonez/Keka/issues/1389) with this step, be sure to try with the web version and not the App Store version.
 
 Simply execute this command in the Terminal:
 
