@@ -42,4 +42,10 @@ Simply execute this command in the Terminal:
 codesign --force --deep --sign - /Applications/Keka.app
 ```
 
+In case this command fails with _"resource fork, Finder information, or similar detritus not allowed"_, execute this first:
+
+```sh
+/usr/bin/xattr -cr /Applications/Keka.app
+```
+
 Keka will now run un-sandboxed and will be able to run your own `rar` binary.
