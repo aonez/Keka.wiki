@@ -25,6 +25,7 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 
 ## Compression
 
+- `Legacy19007zSupport`: Create 7Z files compatible with 19.00 version. Disabling it can use more advanced compression methods from 23.00+ versions but can render files incompatible with non updated extraction tools. Enabled by default since 1.4.1.
 - `ZipUsingAES`: [Use AES256 when creating a password protected ZIP](https://github.com/aonez/Keka/wiki/ZipAES). Disabled by default. This file is only supported on macOS 10.15 or newer or with a third party app (like Keka 👍).
 - `ExportPassword`: When compressing with a password set, this option will generate a TXT containing the password near to the compressed file and with the same name. Disabled by default. In honor to Sean.
 - `CalculateMD5`: After a successful compression a file containing the MD5 checksum will be generated near the compressed file. In honor to  Atomlin (Since 1.2.14).
