@@ -2,7 +2,7 @@ Since macOS 15 Sequoia de Finder Extension is not available in the System Settin
 
 There's currently [no official update or solution from Apple](https://forums.developer.apple.com/forums/thread/756683) ([#1464](https://github.com/aonez/Keka/issues/1464 )).
 
-# Enable it with the companion app
+# How to enable the Finder Extension
 
 There's a workaround implemented in Keka v1.4.4 with the companion app Keka Helper v1.2.0. Just download and install the helper:
 
