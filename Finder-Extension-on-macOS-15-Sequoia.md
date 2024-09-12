@@ -12,7 +12,7 @@ There's a workaround implemented in Keka v1.4.4 with the companion app Keka Help
 
 ## Enable it manually using the Terminal
 
-Thanks to [@JoshuaFern](https://github.com/JoshuaFern) ([#1464](https://github.com/aonez/Keka/issues/1464#issuecomment-2282289452)) and [tathac](https://developer.apple.com/forums/profile/tathac) ([756711](https://developer.apple.com/forums/thread/756711?answerId=796591022#796591022)), with two simple steps the extension can be manually enabled or disabled.
+With two simple steps the extension can be manually enabled or disabled.
 
 1. In the Terminal.app run the following code:
 
@@ -29,3 +29,4 @@ pluginkit -e "use" -u "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
 
 Replace _"use"_ with _"ignore"_ if you want to disable the extension.
 
+Thanks to [@JoshuaFern](https://github.com/JoshuaFern) ([#1464](https://github.com/aonez/Keka/issues/1464#issuecomment-2282289452)) and [tathac](https://developer.apple.com/forums/profile/tathac) ([756711](https://developer.apple.com/forums/thread/756711?answerId=796591022#796591022)) for the tips.
