@@ -4,13 +4,13 @@ There's currently [no official update or solution from Apple](https://forums.dev
 
 # How to enable the Finder Extension
 
+## Using Keka Helper
+
 There's a workaround implemented in Keka v1.4.4 with the companion app Keka Helper v1.2.0. Just download and install the helper:
 
 [Download Keka Helper](https://www.keka.io/externalhelper/)
 
----
-
-## Enable it manually using the Terminal
+## Using the Terminal
 
 With two simple steps the extension can be manually enabled or disabled.
 
