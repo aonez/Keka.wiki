@@ -21,6 +21,7 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 - `UnrarWithP7ZIP`: Use `p7zip` instead of `unrar` for RAR extraction. Disabled by default. (From 1.1.18).
 - `ForceHFSDMG`: Force HFS+ and HFSX instead of APFS when creating a DMG for better compatibility with Mac OS X 10.11 and older. This only affects macOS 10.12 and newer. Enabled by default. (Since 1.0.15 [#159](https://github.com/aonez/Keka/issues/159)).
 - `UseISO9660`: Use ISO966 instead of UDF when creating ISO volumes, for legacy purposes. Disabled by default. (Since 1.2.57).
+- `WelcomeWindowSafeDelay`: On slow computers you can increase the time Keka waits to show the advanced window. Useful when called from the contextual menu to prevent showing that window when there's an operation expected to run. Double value, `0.03` by default. (Since 1.4.5)
 
 
 ## Compression
