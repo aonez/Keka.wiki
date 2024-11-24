@@ -85,4 +85,4 @@ Starting with Keka version 1.1.0, there're some commands that you can use while 
 
 ### Legacy
 
-Versions from 1.2.11 to 1.2.16 should call `--client` instead of `--cli`
+From v1.2.11 to v1.2.16 you should call `--client` instead of `--cli`
