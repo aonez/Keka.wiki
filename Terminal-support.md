@@ -46,20 +46,22 @@ Options:
   --ignore-file-access           ignore the File Access warning and try the operation anyway
 
 To see each binary options just run --client [binary] --help.
-Example: Keka --client 7z --help
+Example: Keka --client 7zz --help
 
 Binaries:
   7z
+  7zz
   brotli
+  kwet
   lbzip2
   lrzip
+  lz4
   lzip
   pbzip2
   pigz
   plzip
-  rar
+  snzip
   tar
-  unace
   unar
   unrar
   xz
