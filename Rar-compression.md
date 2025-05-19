@@ -11,7 +11,7 @@ Note you'll need the command line version compiled for Mac OS X/macOS.
 The paths that can be used are these:
 
 - `/bin/rar`
-- `/opt/homebrew/bin/rar`
+- `/opt/homebrew/bin/rar` (since v1.5.0)
 - `/usr/local/bin/rar`
 - `~/bin/rar`
 
