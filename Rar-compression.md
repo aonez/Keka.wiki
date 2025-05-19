@@ -51,7 +51,7 @@ In case this command fails with _"resource fork, Finder information, or similar 
 
 Keka will now run un-sandboxed and will be able to run your own `rar` binary.
 
-## Fix security issue
+## Fix the security issue
 
 On modern macOS versions the `rar` binary can be blocked. You will see a dialog similar to the one below:
 
