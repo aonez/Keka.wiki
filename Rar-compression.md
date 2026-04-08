@@ -40,7 +40,7 @@ Note you'll need to do this every time you update Keka. This is an unsupported f
 Simply execute this command in the Terminal:
 
 ```sh
-codesign --force --deep --sign - /Applications/Keka.app
+find /Applications/Keka.app/Contents/MacOS -type f -exec codesign --force --sign - {} +
 ```
 
 In case this command fails with _"resource fork, Finder information, or similar detritus not allowed"_, execute this first:
