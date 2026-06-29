@@ -14,7 +14,7 @@ defaults write com.aone.keka <PARAMETER> -bool <TRUE/FALSE>
 - `WelcomeWindowSafeDelay`: On slow computers you can increase the time Keka waits to show the advanced window. Useful when called from the contextual menu to prevent showing that window when there's an operation expected to run. Double value, `0.03` by default. (Since 1.4.5)
 
 ## Compression and extraction
-- `Use7zz`: Use `7zz` instead of `p7zip`. Enabled by default since 1.2.51.
+- `Use7zz`: Use `7zz` instead of `p7zip`. Enabled by default since 1.2.51. Mandatory on Apple Silicon.
 - `UseMultithreadLzip`: Use [plzip](http://www.nongnu.org/lzip/plzip.html) instead of [lzip](http://www.nongnu.org/lzip/). Enabled by default since 1.1.9.
 - `UseMultithreadPbzip2`: Use [pbzip2](http://compression.ca/pbzip2/) instead of [lbzip2](http://lbzip2.org). Enabled by default. (Since 1.1.0-beta.r2466 [#147](https://github.com/aonez/Keka/issues/147), removed in 1.4.6).
 - `UnrarWithP7ZIP`: Use `p7zip` instead of `unrar` for RAR extraction. Disabled by default. (From 1.1.18).
